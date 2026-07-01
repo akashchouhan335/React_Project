@@ -23,7 +23,6 @@ const Agents = () => {
     gsap.to(imageDivRef.current, {
       scrollTrigger: {
         trigger: imageDivRef.current,
-        markers: true,
         start: "top 18.5%",
         end: "top -100%",
         scrub: true,
@@ -42,10 +41,10 @@ const Agents = () => {
 
   return (
     <div>
-      <div className="section1 ">
+      <div className="section1">
         <div
           ref={imageDivRef}
-          className=" absolute h-[19vw] overflow-hidden rounded-3xl top-[8vw] left-[30vw] w-[15vw] bg-red-500"
+          className=" absolute h-[19vw] overflow-hidden rounded-3xl top-[8vw] left-[30vw] w-[15vw]"
         >
           <img
             ref={imageRef}
@@ -71,7 +70,9 @@ const Agents = () => {
           </p>
         </div>
       </div>
-      <div className="section2"></div>
+      <div className="section2">
+
+      </div>
     </div>
   );
 };

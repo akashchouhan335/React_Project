@@ -7,7 +7,7 @@ import HeroMiddleContent from "../components/HeroMiddleContent";
 const Home = () => {
   return (
     <div >
-      <div className="h-screen w-screen fixed">
+      <div className="h-screen w-screen fixed text-white">
         <Video />
       </div>
       <div className=" h-screen w-screen relative flex flex-col justify-between">
